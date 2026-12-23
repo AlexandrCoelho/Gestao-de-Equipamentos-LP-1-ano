@@ -1,0 +1,11 @@
+# NetBeans build output
+LP_8230256_Final/build/
+LP_8230256_Final/dist/
+
+# NetBeans local settings (paths of this computer)
+LP_8230256_Final/nbproject/private/
+
+# Executables and data files created by the program
+*.exe
+*.o
+*.bin

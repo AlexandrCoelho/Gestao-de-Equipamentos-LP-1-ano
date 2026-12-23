@@ -1,0 +1,35 @@
+var users_8h =
+[
+    [ "User", "struct_user.html", "struct_user" ],
+    [ "Users", "struct_users.html", "struct_users" ],
+    [ "MSG_ACRONYM", "users_8h.html#afcf0d1b9d615e36a6965d8e716a79cfc", null ],
+    [ "MSG_CHANGE_STATE", "users_8h.html#aa97fe2839e6ca2e21ed5593d3215ac34", null ],
+    [ "MSG_FUNCTION", "users_8h.html#a9239b923a924db214de1351987e22ea5", null ],
+    [ "MSG_ID_USER", "users_8h.html#a32dff1c2cb15e98362ac4e2db30f9aaa", null ],
+    [ "MSG_MODIFY", "users_8h.html#a97e252b4a0c883c2ccc3997e920ea5b8", null ],
+    [ "MSG_NAME", "users_8h.html#a7c9b0bd56589b250add90a5d1e534f15", null ],
+    [ "MSG_USER_CREATED", "users_8h.html#a0cdb9cfc49a80b29720fe64bc7214810", null ],
+    [ "MSG_USER_DELETED", "users_8h.html#a0ddf3c1eb965e5d67706270ba2bd9efc", null ],
+    [ "MSG_USER_HAS_EQUIP", "users_8h.html#a107b37524c7dcab6180f19840b66589d", null ],
+    [ "NO_USERS", "users_8h.html#a59204ad4450c444482f903b6dadf1438", null ],
+    [ "SIZE_ACRONYM", "users_8h.html#a2543e0175c0565e0b510efa5ac7dc59b", null ],
+    [ "SIZE_FUNCTION", "users_8h.html#aff7f0e715c1d7154e87ab9517000d045", null ],
+    [ "SIZE_NAME", "users_8h.html#a62cf43807d4a406745c3602395fc4b95", null ],
+    [ "USER_FILE_MAGIC", "users_8h.html#af687b23504c745575b4e5f6e3769c3b2", null ],
+    [ "USER_FILE_NAME", "users_8h.html#a5396972da3ed0c81331392c0a26e02e3", null ],
+    [ "USER_NOT_FOUND", "users_8h.html#a91d2a955cc4d87a74095b7055fbd9d7e", null ],
+    [ "StatusUser", "users_8h.html#af4b0b2c4488c3217ae012378824b9de0", [
+      [ "ACTIVE", "users_8h.html#af4b0b2c4488c3217ae012378824b9de0a33cf1d8ef1d06ee698a7fabf40eb3a7f", null ],
+      [ "INACTIVE", "users_8h.html#af4b0b2c4488c3217ae012378824b9de0a3ff8ba88da6f8947ab7c22b7825c6bb6", null ]
+    ] ],
+    [ "createUser", "users_8h.html#abf725c90b7066c66ed21fb49a94f5c2c", null ],
+    [ "deleteUser", "users_8h.html#a8e5d5e895150ce50ff203e5ae78db40c", null ],
+    [ "loadUser", "users_8h.html#a1f82bcf58951c8d8ed6e030d030d86d3", null ],
+    [ "modifyUser", "users_8h.html#aab8193fe5a3d103525f0d8cc3ba87582", null ],
+    [ "printUser", "users_8h.html#a7d2b4c74f379af9dabb9c6dde40e8b34", null ],
+    [ "readUserIndex", "users_8h.html#a00c74bbc404fe743e66d54f05519c05d", null ],
+    [ "saveFileUser", "users_8h.html#a4c7d875892c43da67a6ecffb248712f0", null ],
+    [ "searchUser", "users_8h.html#a9f94e2815c3d5500448b2c99a00e0830", null ],
+    [ "verifyUsers", "users_8h.html#a881d594c735c061e322e53ef44c7dffb", null ],
+    [ "viewUsers", "users_8h.html#aa8d3bab6eb78ef8e2ae02000d2c4d0b3", null ]
+];

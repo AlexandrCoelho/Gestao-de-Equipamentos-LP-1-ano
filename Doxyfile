@@ -1,0 +1,27 @@
+# Doxygen configuration for LP_8230256
+# Generate the documentation with:  doxygen Doxyfile   (run in this folder)
+
+PROJECT_NAME           = LP_8230256
+PROJECT_BRIEF          = "Equipment, user and maintenance management"
+OUTPUT_DIRECTORY       = Doc
+OUTPUT_LANGUAGE        = English
+
+INPUT                  = LP_8230256_Final/include LP_8230256_Final/src
+FILE_PATTERNS          = *.c *.h
+RECURSIVE              = NO
+INPUT_ENCODING         = UTF-8
+
+OPTIMIZE_OUTPUT_FOR_C  = YES
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+SOURCE_BROWSER         = YES
+JAVADOC_AUTOBRIEF      = YES
+
+GENERATE_HTML          = YES
+GENERATE_TREEVIEW      = YES
+SEARCHENGINE           = YES
+GENERATE_LATEX         = NO
+
+HAVE_DOT               = NO
+QUIET                  = YES
+WARN_IF_UNDOCUMENTED   = YES
